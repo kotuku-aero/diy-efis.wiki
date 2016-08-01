@@ -29,23 +29,23 @@ The following pages should help.
 
 [[Building the X11 EFIS on Linux]]
 
-`Building the Windows EFIS`
+[[Building the Windows EFIS]]
 
-`Using Buildroot to build an operating system and toolchain for Raspberry-PI`
+[[Using Buildroot to build an operating system and toolchain for Raspberry-PI]]
 
-`Using the PI compiler to build the EFIS`
+[[Using the PI compiler to build the EFIS]]
 
-`Building the PI image`
+[[Building the PI image]]
 
-`Assembling the AHRS`
+[[Assembling the AHRS]]
 
-`Assembling the EDU`
+[[Assembling the EDU]]
 
-`Assembling the SLCAN`
+[[Assembling the SLCAN]]
 
-`Assembling the PI-HAT`
+[[Assembling the PI-HAT]]
 
-`Programming the PIC processors`
+[[Programming the PIC processors]]
 
-`Debugging and general hacking`
+[[Debugging and general hacking]]
 
