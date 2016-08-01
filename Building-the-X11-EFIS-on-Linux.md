@@ -30,4 +30,6 @@ It takes 2 arguments, the first is the device name of the serial port, the secon
 
 On some systems the time taken for the can daemon can exceed the script time and you will get an error, if so just run it again.  if you type `ifconfig` can0 should be the first device.
 
-You can type `candump` to see the data being sent by the devices.
+You can type `candump can0` to see the data being sent by the devices.
+
+If the can command are not installed then instal the `can-utils` package
