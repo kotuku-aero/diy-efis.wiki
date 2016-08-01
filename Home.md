@@ -27,7 +27,7 @@ If you want to roll your own you **Will** need an Microchip ICD-3 to program the
 
 The following pages should help.
 
-`Building the X11 EFIS on Linux`
+[[Building the X11 EFIS on Linux]]
 
 `Building the Windows EFIS`
 
@@ -48,3 +48,4 @@ The following pages should help.
 `Programming the PIC processors`
 
 `Debugging and general hacking`
+
