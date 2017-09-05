@@ -6,6 +6,8 @@ Neutron micro kernel definitions
 
 **Functions**:
 
+> [`create_can_msg_int16  Create a can message`](#function-create_can_msg_int16-create-a-can-message)
+
 > [`can_send(canmsg_t *)`](#function-can_sendcanmsg_t-)
 
 
@@ -16,10 +18,35 @@ Neutron micro kernel definitions
 
 > [`canmsg_t`](#struct-canmsg_t)
 
+> [`lla_t`](#struct-lla_t)
+
+> [`xyz_t`](#struct-xyz_t)
+
+> [`qtn_t`](#struct-qtn_t)
+
+> [`matrix_t`](#struct-matrix_t)
+
 
 ## Functions
 
 The module `neutron.h` defines the following functions.
+
+### Function `create_can_msg_int16  Create a can message`
+
+
+
+**Parameters:**
+
+- `msg`: Message to construct
+- `message_id`: 11 bit CANAerspace ID
+- `service_code`: Message service code
+- `data`: Data to send
+
+**Returns:**
+
+- pointer to message that is constructed.
+
+Back to [module description](#module-neutronh).
 
 ### Function `can_send(canmsg_t *)`
 
