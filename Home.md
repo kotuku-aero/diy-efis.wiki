@@ -1,49 +1,43 @@
 Welcome to the DIY-EFIS source code repository.
 
+** This documentation is being updated for the 2017 release which has not yet hit the code repository.  However it is such a large rewrite I am updating the Wiki while testing is being completed.  When the code and designs have been tested in a real environment the code will be released.  Expect this around end of October 2017 **
+
 The goal of DIY-EFIS is to provide a reference implementation of an electronic flight information system that a user can build for less than US$ 1000
+
+This can be done 2 ways:
+* Download the designs and code, get boards made and program them using the reference implementation in this repository
+* Buy a kit from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface and using [[Javascript|Ion]]
 
 A second goal and one which is more ambitious is to convince the experimental aviation community that a standardised avionics interconnect is in the interest of all parties including vendors.
 
-This implementation is based on a number of free tools.
+Kotuku Aerospace is the sponsor and copyright holder of the code released into this repository.  This includes the hardware designs.
 
-**For Linux:**
+The hardware designs in this repository are for simple 16bit implementations of the AHRS, EDU and serial CAN adapter for the Raspberry PI.  All of these designs are based on the Kotuku Molecule CanFly kernel.  Molecule is made of a number of public and private components. The following modules are part of the system:
 
-* Microchip MPLAB-X (v3.35 at present) which is the tool to edit, debug and program the PIC processors
-* Eclipse Luna CDT which is the C++ development environment for the EFIS
-* Eagle CAD for the hardware designs, however the free version cannot design most boards as they are too large.
+* [[Neutron]] - A real time kernel that abstracts an underlying platform
+* [[Photon]] - A framebuffer GDI that allows for building graphical displays
+* [[Proton]] - A widget library.  Includes hooks to Muon the ECMA Script interpreter
+* [[Ion]] - A wrapper around the embedded and portable Duktape ECMA Script interpreter.
+* [[Muon]] - A command line interface that allows all CanFly devices to be configured using a friendly interface
+* [[Electron]] - A port layer for Linux that uses pthreads as the native thread library.  Also provides a framebuffer.
+* [[Krypton]] - A port layer for Windows that uses windows threads.  Provides a framebuffer emulator
 
-**For Windows:**
-* Microchip MPLAB-X (v3.35 at present) which is the tool to edit, debug and program the PIC processors
-* Visual Studio 2010 which is the C++ development environment for the EFIS
-* Eagle CAD for the hardware designs, however the free version cannot design most boards as they are too large.
+There are also a couple of tools used to build and test diy-efis:
 
-Kotuku Aerospace is the sponsor and copyright holder of the code released into this repository.  This includes the hardware designs.  Kotuku will sell boards or kits in the folowing configurations:
+* [[CLI]] - A command line compiler that creates the shell interface.
+* [[MSH]] - An emulation shell.  Allows for the development and testing of diy-efis applications.
 
-* **Minimum** This is a blank PCB with any special components, a copy of the circuit diagram for the board, and a bill of materials.
-* **Kit** All components, circuit diagram and instructions.  This includes a pre-programmed processor with the latest microcode if applicable.
-* **Assembled** An assembled and tested product ready to go.
-
-If you want to roll your own you **Will** need an Microchip ICD-3 to program the PIC processors on the boards.  A specialised ICD cable with a Hirose DF13 connector will be needed as well.  Contact Kotuku Aerospace if you want to buy one, or make your own.
+If you want to roll your own hardware based on the public projects you **Will** need an Microchip ICD-3 to program the PIC processors on the boards.  A specialised ICD cable with a Hirose DF13 connector will be needed as well.  Contact Kotuku Aerospace if you want to buy one, or make your own.
 
 The following pages should help.
 
-[[Building the X11 EFIS on Linux]]
+[[CanFly Architecture]]
 
-[[Building the Windows EFIS]]
+[[Building the EFIS on Linux]]
 
-[[Using Buildroot to build an operating system and toolchain for Raspberry-PI]]
+[[Building the Windows MSH]]
 
-[[Using the PI compiler to build the EFIS]]
-
-[[Building the PI image]]
-
-[[Assembling the AHRS]]
-
-[[Assembling the EDU]]
-
-[[Assembling the SLCAN]]
-
-[[Assembling the PI-HAT]]
+[[Downloading and Flashing the DIYEFIS image for the PI]]
 
 [[Programming the PIC processors]]
 
