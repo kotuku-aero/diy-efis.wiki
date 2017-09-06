@@ -98,7 +98,7 @@ Neutron micro kernel definitions
 
 > [`kstrdup(const char *str)`](#function-kstrdupconst-char-str)
 
-> [`emaphore_create(handle_t *semp)`](#function-emaphore_createhandle_t-semp)
+> [`semaphore_create(handle_t *semp)`](#function-semaphore_createhandle_t-semp)
 
 > [`semaphore_close(handle_t hndl)`](#function-semaphore_closehandle_t-hndl)
 
@@ -1083,7 +1083,7 @@ Thread safe string duplicate
 
 Back to [module description](#module-neutronh).
 
-### Function `emaphore_create(handle_t *semp)`
+### Function `semaphore_create(handle_t *semp)`
 
 Create a new semaphore
 
