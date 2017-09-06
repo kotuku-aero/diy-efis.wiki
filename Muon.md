@@ -123,4 +123,11 @@ A sample of a configuration script using the cli (part of the Kotuku AHRS config
 	exit
 
 
+To access the Muon CLI a device/program that implements the CLI service protocol is needed.  That is beyond this Wiki page, however the Kotuku CanUSB device has a built in CLI interface.  The CanUSB connects a standard USB device (PC etc) to the CanFly bus.  There is a built-in command x<id> that will connect to a CanFly device.
+
+Assuming the user will use [Putty|www.putty.org] as the terminal, and the CanFly USB registers as COM5 (typical but by no means will be the same on all workstations) a serial terminal is opened.  The baud rate selected is not relevant.
+
+Once running the user can type xahrs or from the above config file x101 to connect to the device that has a node id of 101.
+
+The configuration commands can then be entered as above or pasted from the clipboard
 
