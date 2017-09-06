@@ -21,7 +21,13 @@ Assuming the publisher is correctly configured, an ECMA script can be created to
 
 The commands are as follows:
 ### add
-**Parameters##
+**Parameters**
+
 <ENUM:can_ids:id>   Either a numeric can ID, or one of the enumerations.  Press ? for help
+
 <STRING:name> Name of the script that holds the handler for the message
+
 <STRING:msg_handler>  Name of the ECMA Script function that is called when the id is received from the publisher
+
+### del
+
