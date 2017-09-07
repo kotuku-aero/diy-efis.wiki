@@ -5,6 +5,7 @@ The library is very simple and is generally called from the main program of the 
 The diy-efis main code is composed of the following code:
 
 
+
 	int main(int argc, char **argv)
 		{
 		// The command line can pass in the name of the registry used to set us up.  In any
@@ -18,10 +19,8 @@ The diy-efis main code is composed of the following code:
 		// TODO: handle this better
 		bool factory_reset = false;
 
+		app_cli_root = &photon_cli_root;
 		electron_init(ini_path, factory_reset);
-
-		// register the muon command line handler
-		muon_initialize_cli();
 
 
 		uint16_t node_id;
@@ -33,14 +32,11 @@ The diy-efis main code is composed of the following code:
 		init_params.node_type = unit_pi;
 		init_params.hardware_revision = 0x11;
 		init_params.software_revision = 0x10;
-		init_params.tx_length = CAN_TX_BUFFER_LEN;
-		init_params.tx_stack_length = 4096;
-		init_params.rx_length = CAN_RX_BUFFER_LEN;
-		init_params.rx_stack_length = 4096;
-		init_params.publisher_stack_length = 4096;
 
+		// register the muon command line handler
+		muon_initialize_cli();
 		// start the canbus stuff working
-		nuetron_init(&init_params, factory_reset);
+		neutron_init(&init_params, factory_reset);
 
 		run_proton(0);
 
