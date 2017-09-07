@@ -1,4 +1,4 @@
-Ion is a wrapper around the [Duktape|duktape.org] ECMA Script interpreter.  It provides a scriptable interface to the operating system, and is intended to be used to customise the devices.
+Ion is a wrapper around the [[Duktape|duktape.org]] ECMA Script interpreter.  It provides a scriptable interface to the operating system, and is intended to be used to customise the devices.
 
 **It is ONLY available on 32 bit devices** These are the Kotuku products and the Raspberry PI.  It is provided as part of the reference implementation to allow any other designs that have a reasonable hardware baseline to provide compatible services.
 
