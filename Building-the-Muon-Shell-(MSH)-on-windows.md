@@ -8,14 +8,12 @@ Just run it!
 
 If you want to test a GUI then you need to have a couple of CLI registry values (CLI script)
 
-`
-mkdir proton
-cd proton
+`mkdir proton'
+`cd proton`
+`uint16 screen-x 320`
+`uint16 screen-y 240`
+`exit`
 
-uint16 screen-x 320
-uint16 screen-y 240
-exit
-`
 
 This will exit MSH.  Restart and you should then get the GUI screen running.
 
