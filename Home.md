@@ -6,7 +6,7 @@ The goal of DIY-EFIS is to provide a reference implementation of an electronic f
 
 This can be done 2 ways:
 * Download the designs and code, get boards made and program them using the reference implementation in this repository
-* Buy a kit from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface and using [[Javascript|Ion]]
+* Buy a device from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface and using [[Javascript|Ion]]
 
 A second goal and one which is more ambitious is to convince the experimental aviation community that a standardised avionics interconnect is in the interest of all parties including vendors.
 
