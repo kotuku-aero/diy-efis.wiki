@@ -85,3 +85,12 @@ To create a Photon application the CLI is used to perform the following:
 2. create a series of window descriptions for each window in that is displayed
 
 ** MORE INFO TO COME ON THE LAYOUT SEQUENCE **
+
+## Menu
+The menu is located as a path in the layout window
+
+string root-menu <path to root menu>
+
+The default is to place all menu's in a folder called menu
+
+The menu is described in the [[Menu]] document
