@@ -1,7 +1,5 @@
 Welcome to the DIY-EFIS source code repository.
 
-** This documentation is being updated for the 2017 release which is the repository under the branch REALEASE_2017.  Significant warning however, is that it is only tested on the PI hardware so far.  Not sure about the embedded code yet, but having said that the code will still work with the old peripherals.  That is no Muon Command Line interface **
-
 The goal of DIY-EFIS is to provide a reference implementation of an electronic flight information system that a user can build for less than US$ 1000
 
 This can be done 2 ways:
