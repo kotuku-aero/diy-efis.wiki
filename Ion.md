@@ -41,3 +41,19 @@ The image has the following form
 |1A|A byte that stops display of the file under DOS when the command type has been used—the end-of-file character.|
 |0A|A Unix-style line ending (LF) to detect Unix-DOS line ending conversion.|
 ***
+After this there is 1 chunk.  It is the form:
+***
+|Length|Chunk Type|Chunk Data|CRC|
+|------|----------|----------|---|
+|4bytes|4bytes|length bytes|4 bytes|
+***
+The contents of the chunk are compressed using the [Deflate](https://en.wikipedia.org/wiki/Deflate) algorithm.
+This format allows for optimal storage of the CLR image in valuable Flash memory.
+The chunk type is stored as nDLL (for nanoDLL).
+The content must be a (PE)[https://en.wikipedia.org/wiki/Portable_Executable] image;
+
+The reason for using a modified PE format is that CanFly has a very efficient png and decompress expander for PNG files.
+** Tools **
+Canfly v2 has two extra tools that can be used to develop applications
+* msh This is a shell that on the operating system loads a complete diy-efis emulator.  This includes ion v2.  Applications can be uploaded and debugged locally using the canfly debugger which uses a tcp socket to emulate the can bus.
+* canfly-publish  This command uses the CanAerospace flash file system service to compress and transmit a diy-efis application to a target device.
