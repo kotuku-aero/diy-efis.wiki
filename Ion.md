@@ -8,5 +8,30 @@ This implementation differs from v1 in that there is a development environment r
 This technology is used in the video devices, rather than the embedded devices.  They will continue to be developed in C and are very optimised and hardware dependent.
 The nano framework is not fully implemented on CanFly.  Our architecture is a message passing using CanAerospace messages, while the nano framework base implementation is a lower level that allows access to hardware interfaces.  Not really useful in a distributed component based system.  We use the corelib, System.Text, System.Threading and System.IO libraries.
 Since diy-efis is modular we have defined two new interfaces called CanFly.Neutron and CanFly.Photon that expose the low level interface to CanFly.
+diy-efis used to have an library called proton that used photon to implement high level widget and window functions.  This is now moved to C# and provided to implement the diy-efis GUI.
+Ion has moved to supporting this architecture and this page explains how it works.
 
+**Neutron**
+This library defines a set of services to support very small (16 bit, 512k memory devices) to reasonably sized (32 bit, 2m devices  + video) devices and of course the Raspberry Pi.
+For the embedded devices we now provide a port of Yaffs to support on the 32 bit devices a 1 mbyte flash file system.  On Linux this is not required and all calls defer to the operating system.
+This is to support a CanAerospace service to upload .net assemblies.
+A key part of the Neutron library is the registry which exposes a hierarchical storage of data.  This is used to store the equivalent of the .net GAC (Global Assembly Cache).
+Otherwise Neutron is un-changed.
+**Ion**
+Ion has been re-written and the cli (muon) has been changed to support loading assemblies into Flash memory and supporting the nanoFramework.  CanFly requires the assemblies to be stored as compressed images.  Normally a .net dll file is stored in binary image form but on a small device, compressing the image is very important.  Secondly the nanoFramework assumes an execute in place format for a DLL.  With yaffs managing the file storage there is no requirement for the image to be consecutive.
+Given this ion will load a DLL into free memory ready for execution.  On the small Kotuku pic32MZ devices this expansion is loaded into the 32mb framebuffer memory.  Since the interpreter runs at full speed and as a n:1 ratio for CLR opcodes the performance impact is acceptable.
+The functions provided by ION are:
+* Loading the initial assembly defined in the registry.
+* Looking up assemblies using the GAC defined in the registry.
+* Decompressing assemblies into low latency RAM ready to be interpreted.
+* Providing a service to allow debugging of the executing instance.
+* Implementation of the Canfly.Neutron and CanFly.Photon interfaces used by the application.
+* Restarting failed applications if an un-handled exception is raised.  Writes the failure to the dmesg in the registry.
+* Muon application to manage the hosted CLR environment.
+** Development and Debugger Plugins **
+Kotuku is providing a debugger and deployment plugin for VS Code.
+The code must be provided in a compressed file format very similar to a .png image.
+The image has the following form
+***
 
+***
