@@ -45,7 +45,8 @@ The functions provided by ION are:
 * Restarting failed applications if an un-handled exception is raised.  Writes the failure to the dmesg in the registry.
 * Muon application to manage the hosted CLR environment.
 
-** Development and Debugger Plugins **
+**Development and Debugger Plugins**
+
 Kotuku is providing a debugger and deployment plugin for VS Code.
 
 The code must be provided in a compressed file format very similar to a .png image.
@@ -75,7 +76,9 @@ The chunk type is stored as nDLL (for nanoDLL).
 The content must be a (PE)[https://en.wikipedia.org/wiki/Portable_Executable] image;
 
 The reason for using a modified PE format is that CanFly has a very efficient png and decompress expander for PNG files.
+
 ** Tools **
+
 Canfly v2 has two extra tools that can be used to develop applications
 * msh This is a shell that on the operating system loads a complete diy-efis emulator.  This includes ion v2.  Applications can be uploaded and debugged locally using the canfly debugger which uses a tcp socket to emulate the can bus.
 * canfly-publish  This command uses the CanAerospace flash file system service to compress and transmit a diy-efis application to a target device.
