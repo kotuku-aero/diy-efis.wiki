@@ -19,6 +19,7 @@ diy-efis used to have an library called proton that used photon to implement hig
 Ion has moved to supporting this architecture and this page explains how it works.
 
 **Neutron**
+
 This library defines a set of services to support very small (16 bit, 512k memory devices) to reasonably sized (32 bit, 2m devices  + video) devices and of course the Raspberry Pi.
 
 For the embedded devices we now provide a port of Yaffs to support on the 32 bit devices a 1 mbyte flash file system.  On Linux this is not required and all calls defer to the operating system.
@@ -30,6 +31,7 @@ A key part of the Neutron library is the registry which exposes a hierarchical s
 Otherwise Neutron is unchanged.
 
 **Ion**
+
 Ion has been re-written and the cli (muon) has been changed to support loading assemblies into Flash memory and supporting the nanoFramework.  CanFly requires the assemblies to be stored as compressed images.  Normally a .net dll file is stored in binary image form but on a small device, compressing the image is very important.  Secondly the nanoFramework assumes an execute in place format for a DLL.  With yaffs managing the file storage there is no requirement for the image to be consecutive.
 
 Given this ion will load a DLL into free memory ready for execution.  On the small Kotuku pic32MZ devices this expansion is loaded into the 32mb framebuffer memory.  Since the interpreter runs at full speed and as a n:1 ratio for CLR opcodes the performance impact is acceptable.
