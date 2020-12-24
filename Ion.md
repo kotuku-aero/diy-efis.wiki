@@ -33,5 +33,10 @@ Kotuku is providing a debugger and deployment plugin for VS Code.
 The code must be provided in a compressed file format very similar to a .png image.
 The image has the following form
 ***
-
+|Values (hex)|Purpose|
+|89|Has the high bit set to detect transmission systems that do not support 8-bit data and to reduce the chance that a text file is mistakenly interpreted as a PNG, or vice versa.|
+|43 4c 52|In ASCII, the letters CLR, allowing a person to identify the format easily if it is viewed in a text editor.|
+|0D 0A|A DOS-style line ending (CRLF) to detect DOS-Unix line ending conversion of the data.|
+|1A|A byte that stops display of the file under DOS when the command type has been used—the end-of-file character.|
+|0A|A Unix-style line ending (LF) to detect Unix-DOS line ending conversion.|
 ***
