@@ -15,7 +15,7 @@ The hardware designs in this repository are for simple 16bit implementations of 
 
 * [[Neutron]] - A real time kernel that abstracts an underlying platform
 * [[Photon]] - A framebuffer GDI that allows for building graphical displays
-* [[Proton]] - A widget library.  Includes hooks to Muon the ECMA Script interpreter
+* [[Proton]] - The GUI wrapper library between [.net nanoFramework](https://www.nanoframework.net) and the CanFly operating system.
 * [[Ion]] - A wrapper around the [.net nanoFramework](https://www.nanoframework.net).
 * [[Muon]] - A command line interface that allows all CanFly devices to be configured using a friendly interface
 * [[Electron]] - A port layer for Linux that uses pthreads as the native thread library.  Also provides a framebuffer.
