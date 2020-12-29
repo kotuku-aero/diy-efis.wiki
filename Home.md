@@ -4,9 +4,10 @@ The goal of DIY-EFIS is to provide a reference implementation of an electronic f
 
 This can be done 2 ways:
 * Download the designs and code, get boards made and program them using the reference implementation in this repository
-* Buy a device from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface and using [[Javascript|Ion]]
+* Buy a device from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface.
+* **(New)** v2 supports the development and deployment of [.net nanoFramework](https://www.nanoframework.net) assemblies onto the display devices.  All of the widgets are provided in source code and can be customized.
 
-A second goal and one which is more ambitious is to convince the experimental aviation community that a standardised avionics interconnect is in the interest of all parties including vendors.
+A second goal and one which is more ambitious is to convince the experimental aviation community that a standardized avionics interconnect is in the interest of all parties including vendors.
 
 Kotuku Aerospace is the sponsor and copyright holder of the code released into this repository.  This includes the hardware designs.
 
@@ -15,7 +16,7 @@ The hardware designs in this repository are for simple 16bit implementations of 
 * [[Neutron]] - A real time kernel that abstracts an underlying platform
 * [[Photon]] - A framebuffer GDI that allows for building graphical displays
 * [[Proton]] - A widget library.  Includes hooks to Muon the ECMA Script interpreter
-* [[Ion]] - A wrapper around the embedded and portable Duktape ECMA Script interpreter.
+* [[Ion]] - A wrapper around the [.net nanoFramework](https://www.nanoframework.net).
 * [[Muon]] - A command line interface that allows all CanFly devices to be configured using a friendly interface
 * [[Electron]] - A port layer for Linux that uses pthreads as the native thread library.  Also provides a framebuffer.
 * [[Krypton]] - A port layer for Windows that uses windows threads.  Provides a framebuffer emulator
@@ -31,7 +32,7 @@ The following pages should help.
 
 [[CanFly Architecture]]
 
-[[Building the EFIS on Linux]]
+[[Building the EFIS forLinux]]
 
 [[Building the Windows MSH]]
 
@@ -40,4 +41,9 @@ The following pages should help.
 [[Programming the PIC processors]]
 
 [[Debugging and general hacking]]
+
+[[Licencing]]
+
+[[CanFly Id Register]]
+
 
