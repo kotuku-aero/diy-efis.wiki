@@ -18,4 +18,4 @@ The cable (over short distances) works fine with low cost screened USB cable.  H
 
 Internally on devices the male connector will be wired as:
 
-![CanFly Connector](https://github.com/kotuku-aero/diy-efis/resources/CanFlyConnector.png "CanFlyConnector")
+![CanFly Connector](https://github.com/kotuku-aero/diy-efis/blob/master/resources/CanFlyConnector.PNG "CanFlyConnector")
