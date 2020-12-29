@@ -42,7 +42,7 @@ The following pages should help.
 
 [[Debugging and general hacking]]
 
-[[Licencing]]
+[[Licensing]]
 
 [[CanFly Id Register]]
 
