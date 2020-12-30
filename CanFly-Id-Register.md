@@ -90,6 +90,8 @@ The purpose of this is to ensure that if a new set of ID's is defined by a manuf
 |id_throttle_position_b |696| SHORT||
 |id_ambient_pressure_b |698| SHORT||
 |id_mixture_lever |700| SHORT | 0-100%|
+|id_mixture_lever_a|701|SHORT |0-100%|
+|id_mixture_lever_b|701|SHORT |0-100%|
 |id_propeller_speed_lever |800| SHORT | rpm|
 |id_propeller_motor_current |801| SHORT | A|
 |id_propeller_low_speed |802| SHORT | rpm|
