@@ -85,6 +85,8 @@ The purpose of this is to ensure that if a new set of ID's is defined by a manuf
 |id_set_left_fuel_qty |674| SHORT | l|
 |id_set_right_fuel_qty |675| SHORT | l|
 |id_fuel_pressure |684| FLOAT | hPa|
+|id_fuel_pressure_a |685| FLOAT | hPa|
+|id_fuel_pressure_b |686| FLOAT | hPa|
 |id_throttle_position_a |692| SHORT||
 |id_ambient_pressure_a |694| SHORT||
 |id_throttle_position_b |696| SHORT||
