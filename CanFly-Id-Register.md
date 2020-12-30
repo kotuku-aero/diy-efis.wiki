@@ -92,12 +92,16 @@ The purpose of this is to ensure that if a new set of ID's is defined by a manuf
 |id_mixture_lever |700| SHORT | 0-100%|
 |id_mixture_lever_a|701|SHORT |0-100%|
 |id_mixture_lever_b|701|SHORT |0-100%|
+|id_aux1_fuel_quantity|710|SHORT|L|
+|id_aux2_fuel_quantity|711|SHORT|L|
 |id_propeller_speed_lever |800| SHORT | rpm|
 |id_propeller_motor_current |801| SHORT | A|
 |id_propeller_low_speed |802| SHORT | rpm|
 |id_propeller_high_speed |803| SHORT | rpm|
 |id_dc_voltage |920| SHORT | V|
-|id_dc_current |930| SHORT | A|
+|id_dc_current |930| FLOAT| A|
+|id_dc_current_a |931| FLOAT| A|
+|id_dc_current_b |932| FLOAT| A|
 |id_voltage_a |950| SHORT||
 |id_voltage_b |954| SHORT||
 |id_track |1006| FLOAT | radians track over the ground (true)|
