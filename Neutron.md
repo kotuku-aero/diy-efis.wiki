@@ -12,6 +12,6 @@ Nuetron is a Real-Time kernel that is intended to provide an abstract layer for 
 There are a number pf abstraction layers that support executing Neutron on differing hardware platforms.
 * [[Krypton]] for Windows
 * [[Electron]] for Linux
-* [[Atom]] for Embedded devices.  Currently ported to PIC16 processors.
+* [[Atom]] for Embedded devices.  Currently ported to dsPIC33 and pic32MZ processors.
 
 The documentation for the Neutron kernel is located [[here|neutron.doc]]
