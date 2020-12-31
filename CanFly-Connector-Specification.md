@@ -1,6 +1,6 @@
 The CanFly connector is a 9 pin D connector.  On devices, it is a male connector.  Daisy Chain Cables are female.
 
-Each end of the daisy-chain require a 120 ohm termination resistor.  The Can Bus operates at 125 kbit/sec.
+Each end of the daisy-chain require a 120 ohm termination resistor.  The Can Bus operates at 240 kbit/sec.
 
 The cable (over short distances) works fine with low cost screened USB cable.  However since most CanFly devices can be powered from the 4 wire bus care must be used to ensure the cable current capacity is not exceeded. The following table assumes the USB color coding
 
