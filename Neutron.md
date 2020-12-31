@@ -1,4 +1,4 @@
-Nuetron is a Real-Time kernel that is intended to provide an abstract layer for all of the CanFly modules.  Some of the rules used when Nuetron was designed is:
+Neutron is a Real-Time kernel that is intended to provide an abstract layer for all of the CanFly modules.  Some of the rules used when Neutron was designed is:
 
 * All routines should return a result_t type to show success/failure.
 * Simple primitives are preferred over complex methods.
@@ -7,7 +7,7 @@ Nuetron is a Real-Time kernel that is intended to provide an abstract layer for 
 * Vectors are provided.
 * Queues are provided (really a combination of a vector and semaphore).
 * Interrupt safe calls are provided.
-* Cooperative multi-tasking (no preemption) to allow for real-time performance.  Note that Windows and Linux are pre-emptive but Nuetron does not need that
+* Multitasking kernel, on Windows and Linux native threads are used.
 
 There are a number pf abstraction layers that support executing Neutron on differing hardware platforms.
 * [[Krypton]] for Windows
