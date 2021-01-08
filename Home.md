@@ -5,7 +5,7 @@ The goal of DIY-EFIS is to provide a reference implementation of an electronic f
 This can be done 2 ways:
 * Download the designs and code, get boards made and program them using the reference implementation in this repository
 * Buy a device from [Kotuku Aerospace](https://www.kotuku.aero) and start customizing the devices from the [[CLI|Muon]] interface.
-* **(New)** v2 supports the development and deployment of [.net nanoFramework](https://www.nanoframework.net) assemblies onto the display devices.  All of the widgets are provided in source code and can be customized.
+* **(New)** v2 supports the development and deployment of [.net nanoFramework](https://www.nanoframework.net) assemblies onto the display devices.  All of the widgets are provided in source code and can be customized. I have started a page with [[Implementation Notes]]
 
 A second goal and one which is more ambitious is to convince the experimental aviation community that a standardized avionics interconnect is in the interest of all parties including vendors.
 
