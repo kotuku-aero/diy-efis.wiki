@@ -24,7 +24,6 @@ This is the packages.config:
 
     <?xml version="1.0" encoding="utf-8"?>
     <packages>
-      <package id="nanoFramework.CoreLibrary" version="1.7.3" targetFramework="netnanoframework10" />
       <package id="nanoFramework.CoreLibrary.NoReflection" version="1.7.3" targetFramework="netnanoframework10" />
       <package id="nanoFramework.System.Collections" version="1.1.0" targetFramework="netnanoframework10" />
       <package id="nanoFramework.System.Math" version="1.3.0" targetFramework="netnanoframework10" />
