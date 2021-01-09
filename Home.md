@@ -15,11 +15,14 @@ The hardware designs in this repository are for simple 16bit implementations of 
 
 * [[Neutron]] - A real time kernel that abstracts an underlying platform
 * [[Photon]] - A framebuffer GDI that allows for building graphical displays
-* [[Proton]] - The GUI wrapper library between [.net nanoFramework](https://www.nanoframework.net) and the CanFly operating system.
 * [[Ion]] - A wrapper around the [.net nanoFramework](https://www.nanoframework.net).
 * [[Muon]] - A command line interface that allows all CanFly devices to be configured using a friendly interface
 * [[Electron]] - A port layer for Linux that uses pthreads as the native thread library.  Also provides a framebuffer.
 * [[Krypton]] - A port layer for Windows that uses windows threads.  Provides a framebuffer emulator
+
+Here is a block diagram of the architecture of the 2021 release of CanFly showing the system interactions.
+
+![Architecture](https://github.com/kotuku-aero/diy-efis/blob/master/presentations/Architecture.png)
 
 There are also a couple of tools used to build and test diy-efis:
 
