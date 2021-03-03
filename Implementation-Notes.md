@@ -20,7 +20,6 @@ Given these issues, the C# interpreter has opted to implement reference counting
 * The system can fail with what is called a **deadly embrace** that is an object is created that holds a reference to its parent so neither can be returned to the pool.  This can be solved using good programming and 2 tools; A weak reference from the child to the parent can be used.  If the parent is released, the weak reference becomes invalid and the child will then be released, Implementing IDisposable on the child object and parent.  The parent should call the child Dispose method then set the reference to null when the parent is disposed.
 * No generics.  Too complex and of little value in a small implementation.  CanFly uses an interpreter, not a JIT compiler so compiling generics to code at runtime is not practical.
 
-Other than that the C# in
 
 **CanFly.CoreLibrary**
 
