@@ -8,8 +8,7 @@ The CDB is hierarchical and allows for many types of configuration settings.  Pr
 
 For example at the root of the CDB when the diy-efis emulator is running, the commands are are:
 
-`
-uint16  
+`uint16  
 
 int16  
  
@@ -62,9 +61,7 @@ When a command is being entered pressing the Tab key will expand the current com
 
 This is done using the familiar directory structure and the `cd` command.  With the provided CDB the `ls .` command yields:
 
-`/> ls .
-
-script dmesg
+`script dmesg
 
 dir    neutron
 
