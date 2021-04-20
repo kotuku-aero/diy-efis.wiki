@@ -9,8 +9,7 @@ Installing and running diy-efis on Windows.
 * Download [GNU Make for Windows](http://gnuwin32.sourceforge.net/downlinks/make.php)
 * Add the path to Make to the environment.  This defaults to: C:\Program Files (x86)\GnuWin32\bin
 * Download and install [Visual Studio Code](https://code.visualstudio.com/download)
-* If you don't have Visual Studio 2019 install download and install the [Roslyn compiler](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
-* You may have to put the path to the compiler in your PATH veriable.  This is currently C:\Windows\Microsoft.NET\Framework\v4.0.30319
+* If you don't have Visual Studio 2019 install download and install the [Community Edition](https://visualstudio.microsoft.com/downloads/).  This is to get the latest Roslyn Compiler. The MS Build tools are too old and don't have the correct version of the compiler.
 * Clone the diy-efis repository using the url https://github.com/kotuku-aero/diy-efis.git
 * Run VSCode and open the framework folder.
 * Ensure VSCode has the C# extension enabled
