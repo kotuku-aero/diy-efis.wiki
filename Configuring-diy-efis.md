@@ -10,26 +10,47 @@ For example at the root of the CDB when the diy-efis emulator is running, the co
 
 `
 uint16  
-int16   
+
+int16  
+ 
 uint32  
-int32   
-xyz     
+
+int32  
+ 
+xyz   
+  
 matrix  
+
 string  
+
 script  
-bool    
+
+bool   
+ 
 float   
-edit    
+
+edit   
+ 
 cat     
+
 rm      
+
 mkdir   
+
 rmdir   
+
 cd      
+
 ls      
+
 neutron 
+
 send_can
+
 debug   
+
 recv_can
+
 exit    
 `
 
@@ -42,11 +63,17 @@ When a command is being entered pressing the Tab key will expand the current com
 This is done using the familiar directory structure and the `cd` command.  With the provided CDB the `ls .` command yields:
 
 `/> ls .
+
 script dmesg
+
 dir    neutron
+
 dir    ion
+
 dir    krypton
+
 dir    debug
+
 dir    proton
 
 />
@@ -57,10 +84,15 @@ To navigate into the proton key the command `cd proton` is made.  Listing that w
 `/> cd proton
 
 /proton> ls .
+
 string layout "pfd"
+
 uint16 screen-x 320
+
 uint16 screen-y 240
+
 dir    pfd
+
 dir    edu
 
 /proton>
