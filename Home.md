@@ -6,7 +6,8 @@ Kotuku Aerospace is the sponsor and copyright holder of the code released into t
 
 Installing and running diy-efis on Windows.
 
-* Download [GNU Make for Windows](http://gnuwin32.sourceforge.net/downlinks/make.php)
+* Download and install [GNU Make for Windows](http://gnuwin32.sourceforge.net/downlinks/make.php)
+* Download and install the [GNU Core Utils for Windows](http://gnuwin32.sourceforge.net/packages/coreutils.htm)
 * Add the path to Make to the environment.  This defaults to: C:\Program Files (x86)\GnuWin32\bin
 * Download and install [Visual Studio Code](https://code.visualstudio.com/download)
 * If you don't have Visual Studio 2019 install download and install the [Community Edition](https://visualstudio.microsoft.com/downloads/).  This is to get the latest Roslyn Compiler. The MS Build tools are too old and don't have the correct version of the compiler.  We will probably bundle some sort of Roslyn Fork eventually.  Select .Net desktop development to get the minimum tools.
