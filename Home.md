@@ -26,6 +26,16 @@ Navigate to the /tools/vscode directory and install the vsix:
 
 Once installed you should be able to build, launch, and debug the diy-efis project
 
+After the project is built you should be able to launch the MFD3 version.  This is the small Kotuku 320x240 screen:
+
+![MFD3](https://github.com/kotuku-aero/diy-efis/blob/master/resources/launch-mfd3.png)
+
+The debugger is functional and breakpoints can be set as needed.
+
+![Debugger attached](https://github.com/kotuku-aero/diy-efis/blob/master/resources/diy-efis-running.png)
+
+If the application runs the PFD should then display
+
 
 
 
